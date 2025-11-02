@@ -1,0 +1,3 @@
+C:/Users/Greci/CLionProjects/ImageProcessingProject/cmake-build-debug/CMakeFiles/ImageProcessingProject.dir
+C:/Users/Greci/CLionProjects/ImageProcessingProject/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Greci/CLionProjects/ImageProcessingProject/cmake-build-debug/CMakeFiles/rebuild_cache.dir
